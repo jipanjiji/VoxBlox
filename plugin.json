@@ -1,0 +1,12 @@
+{
+  "name": "voxblox",
+  "displayName": "VoxBlox Foundry",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "description": "All-in-one Roblox game creation suite bundling an end-to-end game builder with procedural Blender map generation, stud/voxel 3D models & rigs, vibrant stud UI menus/HUD, and a bundled icon pack.",
+  "suggestedPrompts": [
+    "Build a complete Roblox pet simulator game with a lobby map, 3 animated stud pets, and HUD + Shop UI",
+    "Create a stud-voxel boss creature with rig and preview sheet for Roblox",
+    "Build and install a full Roblox HUD, Shop, Quests, Backpack, Index, Settings, and Rebirth UI with icons"
+  ]
+}
